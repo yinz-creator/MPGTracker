@@ -8,11 +8,6 @@ This is an implementation for paper "Satellite-borne Vehicles Tracking: A Motion
 
 We propose a complete solution for dense vehicle multi-object tracking in satellite videos. First, a dense vehicle tracking dataset for satellite videos, termed VDD-VEH, is constructed by augmenting conventional spatial annotations with motion information. The dataset contains 70,665 images and 15,461 vehicle instances. Second, a Motion Position Graph (MPG) is proposed to map object spatial locations and motion cues into a unified three-dimensional spatio-temporal graph structure. In MPG, nodes are constructed from object locations predicted by DSFNet, while edges are generated from motion flow estimated by RAFT and weighted using a multi-feature edge weighting strategy that integrates spatio-temporal consistency information, thereby formulating multi-object tracking as a global graph optimization problem. Finally, a global trajectory association method based on integer linear programming is designed, together with trajectory filtering and fragment stitching modules, to refine long-term associations and improve the accuracy and completeness of trajectories for small and densely distributed vehicles.
 
-## Download
-You can now download the complete datasets directly from [[BaiduYun](https://pan.baidu.com/s/1h2xqaZ2V1D1M_65ZGcWHoA?pwd=aqx2)](Sharing code: aqx2).
-
-The trained weight is available at [[BaiduYun](https://pan.baidu.com/s/1_ZHEmP8nCCQWiui4yRFU1w?pwd=6a8j)](Sharing code: 6a8j). You can download the model and put it to the weights folder.
-
 ## Data
 VDD-VEH contains 255 video sequences for tracking moving vehicles, of which 177 are used as training sets, 52 as validation sets, and 26 as test sets. All data were captured by the Jilin-1 satellite with a frame rate of 10FPS and a spatial resolution of 0.92m.
 
